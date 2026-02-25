@@ -1,0 +1,14 @@
+[filtering-for]
+  other = "Filtrer par"
+
+[no-posts]
+  other = "Pas encore d'articles"
+
+[email-subject]
+  other = "Répondre à "
+
+[email-reply]
+  other = "Répondre à cet article par email"
+
+[skip-link]
+  other = "Aller au contenu principal"

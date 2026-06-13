@@ -1,0 +1,14 @@
+[filtering-for]
+  other = "Příspěvky označené"
+
+[no-posts]
+  other = "Zatím žádné příspěvky"
+
+[email-subject]
+  other = "Reakce na "
+
+[email-reply]
+  other = "Reagovat na tento příspěvek e-mailem"
+
+[skip-link]
+  other = "Na hlavní stránku"
